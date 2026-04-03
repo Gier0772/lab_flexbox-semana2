@@ -1,0 +1,288 @@
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9fafb;
+}
+
+/* ========== CABECERA CON FLEXBOX ========== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 50px;
+    background-color: #2d6a4f;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #d8f3dc;
+}
+
+.btn {
+    padding: 10px 24px;
+    background-color: #f4a261;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #e76f51;
+}
+
+/* ========== HERO CON FLEXBOX ========== */
+.hero {
+    display: flex;
+    gap: 50px;
+    padding: 60px 50px;
+    background: linear-gradient(135deg, #e9f5f0 0%, #ffffff 100%);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.hero-texto {
+    flex: 1;
+    min-width: 250px;
+}
+
+.hero-texto h1 {
+    font-size: 48px;
+    color: #1b4332;
+    margin-bottom: 20px;
+}
+
+.hero-texto h1 span {
+    color: #f4a261;
+}
+
+.hero-texto p {
+    font-size: 18px;
+    color: #2d6a4f;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.btn-hero {
+    padding: 12px 32px;
+    background-color: #2d6a4f;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-imagen {
+    flex: 1;
+    min-width: 250px;
+}
+
+.hero-imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ========== SERVICIOS (TARJETAS) ========== */
+.servicios, .testimonios {
+    padding: 60px 50px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #1b4332;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    flex: 1 1 280px;
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Reto 1: Tarjeta destacada con flex-grow */
+.card.destacada {
+    flex-grow: 2;
+    background: linear-gradient(135deg, #fff3e0, #ffe8d6);
+    border: 2px solid #f4a261;
+}
+
+/* Reto 2: Cambiar orden visual */
+.card:first-child {
+    order: 2;
+}
+
+.card:nth-child(2) {
+    order: 1;
+}
+
+.card:nth-child(3) {
+    order: 3;
+}
+
+.card-icono {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 24px;
+    color: #2d6a4f;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+}
+
+/* ========== SEGUNDA FILA (TESTIMONIOS) ========== */
+.card-testimonio {
+    flex: 1 1 280px;
+    background-color: #2d6a4f;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-align: center;
+    font-style: italic;
+}
+
+.card-testimonio p:first-child {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card-testimonio h4 {
+    margin-top: 15px;
+    color: #f4a261;
+}
+
+/* ========== CTA (LLAMADO A LA ACCIÓN) ========== */
+.cta {
+    background: linear-gradient(135deg, #f4a261, #e76f51);
+    margin: 0 50px 50px 50px;
+    border-radius: 24px;
+    padding: 50px;
+    text-align: center;
+}
+
+.cta-contenido h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.cta-contenido p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn-cta {
+    padding: 14px 36px;
+    background-color: white;
+    border: none;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #e76f51;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.btn-cta:hover {
+    transform: scale(1.05);
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    background-color: #1b4332;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* ========== MEDIA QUERY (MÓVIL) - Reto 4 ========== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    
+    .hero-texto h1 {
+        font-size: 32px;
+    }
+    
+    .servicios, .testimonios {
+        padding: 40px 20px;
+    }
+    
+    .cta {
+        margin: 0 20px 30px 20px;
+        padding: 30px 20px;
+    }
+    
+    h2 {
+        font-size: 28px;
+    }
+}
